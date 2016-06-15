@@ -6,5 +6,6 @@
   * Ashley
 * [Google Gson](https://github.com/google/gson) (Included)
 * [Reflections](https://github.com/ronmamo/reflections) (Included)
+* [Kryonet](https://github.com/EsotericSoftware/kryonet)
 
 Argent does not include the libGdx framework
